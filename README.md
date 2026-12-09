@@ -1,4 +1,3 @@
-﻿# Linked-list-in-C
 
 # Singly Linked List in C
 
